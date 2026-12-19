@@ -1,6 +1,6 @@
 # On-Premise Project Management Software: A Self-Hosting Checklist
 
-![On-premise project management software self-hosting checklist](images/on-premise-self-hosting-checklist.jpg)
+![On-premise project management software self-hosting checklist](on-premise-self-hosting-checklist.jpg)
 
 Running project management software on your own servers gives you control over data, access and upgrades. Use this checklist before you pick a tool.
 
